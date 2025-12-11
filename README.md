@@ -95,3 +95,18 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+🔔 What is Notifee?
+
+Notifee is a premium React Native library for advanced, high-quality local & push notifications.
+
+It is created by the same team behind React Native Firebase.
+
+Think of Notifee as:
+
+FCM = notification delivery system
+Notifee = notification UI + advanced features inside the device
+
+FCM sends notifications
+➡ Your app receives them
+➡ Notifee controls how they look, behave, and interact
